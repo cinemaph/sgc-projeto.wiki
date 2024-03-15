@@ -1,7 +1,7 @@
 ***
 # **Sistema de Gerenciamento de Cinema**
 
-Resumo aqui
+O sistema proposto tem como objetivo simplificar as operações do Cinema, permitindo o controle da capacidade das salas e gestão detalhada do catálogo de filmes em exibição, com informações como título, gênero e elenco. Também terão o controle das vendas de ingressos, garantindo que sejam vendidos apenas os ingressos correspondentes à capacidade da sala e que os clientes tenham acesso apenas a sessões com ingressos ainda disponíveis. 
 
 ***
 ## Helen Motta
