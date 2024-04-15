@@ -1,11 +1,11 @@
 # Especificação do Cenário – Venda de Ingressos
 
-![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/58bf16eb-1bb3-44d4-8d13-b6658c549eb5)
+![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/29c4eb19-8fd4-4ac5-86b2-e9a0dc186784)
 
-![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/92d216ab-3437-4ceb-b73f-aaceb6fa9f4b)
+![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/7338d8ee-723d-4138-94ae-886e95fe1cb2)
 
-![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/3b959101-93cf-4426-914f-d5b68763d3a8)
+![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/c0379375-71ed-4e07-b881-da5c7c570e25)
 
-![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/59fb9871-e199-49b9-96bd-a523109b3a84)
+![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/174fa3eb-137d-457a-b30d-d7963e046f29)
 
 ![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/582f59db-1932-4f2e-ba98-7d45b8623c3c)
