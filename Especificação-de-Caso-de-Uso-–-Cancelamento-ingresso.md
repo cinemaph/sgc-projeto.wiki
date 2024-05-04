@@ -1,6 +1,6 @@
 
-![WhatsApp Image 2024-05-04 at 14 46 21](https://github.com/cinemaph/sgc-projeto/assets/125514482/a7e835a5-37ec-406f-8728-7174a081744b)
-![WhatsApp Image 2024-05-04 at 14 46 22](https://github.com/cinemaph/sgc-projeto/assets/125514482/d05a019c-fdaf-4552-87db-603ecfe8d9a5)
-![WhatsApp Image 2024-05-04 at 14 46 23](https://github.com/cinemaph/sgc-projeto/assets/125514482/5f52b5fe-6fe3-4ec8-980f-f8ea303065d1)
-![WhatsApp Image 2024-05-04 at 14 46 23 (1)](https://github.com/cinemaph/sgc-projeto/assets/125514482/46466680-7d30-42a9-a559-a17c61267c1b)
-![WhatsApp Image 2024-05-04 at 14 46 24](https://github.com/cinemaph/sgc-projeto/assets/125514482/c75c01f2-a05e-4471-bd6b-6ca74e4f31c1)
+![WhatsApp Image 2024-05-04 at 15 01 58](https://github.com/cinemaph/sgc-projeto/assets/125514482/4baae3de-f9f6-4bd6-8b32-b39a76c5686c)
+![WhatsApp Image 2024-05-04 at 15 01 59](https://github.com/cinemaph/sgc-projeto/assets/125514482/97ce7c8e-ba57-41b1-b285-08794ef2e548)
+![WhatsApp Image 2024-05-04 at 15 01 59 (1)](https://github.com/cinemaph/sgc-projeto/assets/125514482/cac9e2b0-a48a-4419-9409-384224d8820c)
+![WhatsApp Image 2024-05-04 at 15 02 00](https://github.com/cinemaph/sgc-projeto/assets/125514482/5dee7b05-7e36-4959-8e05-52d74ad77a1e)
+![WhatsApp Image 2024-05-04 at 15 02 01](https://github.com/cinemaph/sgc-projeto/assets/125514482/bd8d1223-9344-4ae5-a1a1-8cab38d04f88)
