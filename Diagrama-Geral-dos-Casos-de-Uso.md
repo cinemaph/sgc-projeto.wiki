@@ -1,1 +1,1 @@
-![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/9bccf036-7a71-49b8-9d3b-ac787a9cdc0f)
+![Captura de tela 2024-05-04 151217](https://github.com/cinemaph/sgc-projeto/assets/96534574/43a0e35e-c7a6-4e6a-985b-d14fc8b02ce9)
