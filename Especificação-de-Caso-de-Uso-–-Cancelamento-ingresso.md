@@ -1,6 +1,7 @@
 
-![cancelamento de ingresso](https://github.com/cinemaph/sgc-projeto/assets/125514482/0ddecfdd-2175-4e10-96f1-1dd8f19622f7)
-![WhatsApp Image 2024-05-04 at 15 01 59](https://github.com/cinemaph/sgc-projeto/assets/125514482/97ce7c8e-ba57-41b1-b285-08794ef2e548)
-![WhatsApp Image 2024-05-04 at 15 01 59 (1)](https://github.com/cinemaph/sgc-projeto/assets/125514482/cac9e2b0-a48a-4419-9409-384224d8820c)
-![WhatsApp Image 2024-05-04 at 15 02 00](https://github.com/cinemaph/sgc-projeto/assets/125514482/5dee7b05-7e36-4959-8e05-52d74ad77a1e)
-![WhatsApp Image 2024-05-04 at 15 02 01](https://github.com/cinemaph/sgc-projeto/assets/125514482/bd8d1223-9344-4ae5-a1a1-8cab38d04f88)
+![cancelamento 1](https://github.com/cinemaph/sgc-projeto/assets/125514482/cc31c3fb-e589-4f65-a62d-68b8eb6c6510)
+![cancelamento 2](https://github.com/cinemaph/sgc-projeto/assets/125514482/1455bcab-30f6-4a07-8a64-b88cdb6085c7)
+![cancelamento 3](https://github.com/cinemaph/sgc-projeto/assets/125514482/c85cf1be-87e8-4755-a03c-bbe5a1fdf766)
+![cancelamento 4](https://github.com/cinemaph/sgc-projeto/assets/125514482/b8826c1c-bc17-426e-b22a-e9586174a0d4)
+![cancelamento 5](https://github.com/cinemaph/sgc-projeto/assets/125514482/c5238ec3-c345-466a-aed3-1faa904084b9)
+
