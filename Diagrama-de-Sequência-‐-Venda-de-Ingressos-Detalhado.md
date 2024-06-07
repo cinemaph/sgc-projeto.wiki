@@ -1,1 +1,1 @@
-![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/5fa941b2-1660-4767-a14d-54e3d7fbc671)
+![image](https://github.com/cinemaph/sgc-projeto/assets/96534574/d9c15d34-42e3-4b2c-86ea-623665290e18)
