@@ -1,4 +1,2 @@
 
-
-
-![diagramadesequenciafinal](https://github.com/cinemaph/sgc-projeto/assets/125514482/caa27f23-b445-4295-8461-5854e59e8edd)
+![diagramadesequenciadetalhadofinal](https://github.com/cinemaph/sgc-projeto/assets/125514482/6446329a-89a6-4ab0-a4a0-3883752e145e)
